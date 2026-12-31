@@ -1,0 +1,9 @@
+ADVANCED ANALYTICS — BUSINESS INSIGHTS
+=============================================
+Highest historical 95% VaR in the report: AMFI code 119599.0 (2.69%).
+Investor cohort activity has been calculated for 24 starting months.
+3385 investors had no recorded SIP in the latest two or more calendar months of the dataset.
+Sector concentration HHI was calculated at the available data grouping level. Review the HHI report for its scope.
+A demonstration fund-matching score was calculated using historical return, Sharpe ratio and expense ratio fields.
+VaR/CVaR and Sharpe are historical measures, not predictions.
+The risk-profile matching output is an educational demonstration, not personal investment advice.

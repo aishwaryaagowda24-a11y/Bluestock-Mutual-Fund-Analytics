@@ -1,0 +1,45 @@
+amfi_code,scheme_name,risk_grade,profile_demo,demo_score,return_3yr_pct,sharpe_ratio,expense_ratio_pct
+119599,SBI Small Cap Fund - Direct Plan - Growth,Very High,High,0.8333333333333333,23.14,0.93,0.72
+119598,SBI Small Cap Fund - Regular Plan - Growth,Very High,High,0.8,23.39,0.94,1.43
+120505,ICICI Pru Midcap Fund - Regular - Growth,High,High,0.7222222222222223,18.08,0.95,1.36
+120843,Kotak Flexicap Fund - Regular - Growth,Moderately High,High,0.6666666666666666,15.65,0.98,1.45
+120842,Kotak Emerging Equity Fund - Regular - Growth,High,High,0.6444444444444445,18.23,0.96,1.56
+119095,Axis Small Cap Fund - Regular - Growth,Very High,High,0.6333333333333334,20.98,0.84,1.38
+101207,ABSL Small Cap Fund - Regular - Growth,Very High,High,0.6166666666666667,22.38,0.9,1.53
+120506,ICICI Pru Value Discovery Fund - Regular - Growth,Moderately High,High,0.5777777777777777,14.76,0.98,1.41
+100033,HDFC Mid-Cap Opportunities Fund - Regular - Growth,High,High,0.5222222222222223,16.58,0.87,1.38
+102887,UTI Flexi Cap Fund - Regular - Growth,Moderately High,High,0.47777777777777786,15.34,0.96,1.64
+118634,Nippon India Small Cap Fund - Regular - Growth,Very High,High,0.4722222222222222,20.15,0.81,1.53
+149323,DSP Midcap Fund - Regular - Growth,High,High,0.4444444444444445,17.16,0.9,1.61
+149324,DSP Small Cap Fund - Regular - Growth,Very High,High,0.41666666666666674,20.08,0.8,1.52
+102886,UTI Mid Cap Fund - Regular - Growth,High,High,0.37777777777777777,15.61,0.82,1.51
+148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,Moderately High,High,0.36111111111111116,14.56,0.91,1.52
+125498,HDFC Mid-Cap Opportunities Fund - Direct - Growth,High,High,0.34444444444444444,15.29,0.8,0.78
+119094,Axis Midcap Fund - Regular - Growth,High,High,0.2888888888888889,15.18,0.8,1.38
+148569,Mirae Asset Tax Saver Fund - Regular - Growth,High,High,0.1,13.58,0.8,1.6
+120507,ICICI Pru Liquid Fund - Regular - Growth,Low,Low,0.8666666666666667,7.68,7.68,0.74
+120844,Kotak Liquid Fund - Regular - Growth,Low,Low,0.7000000000000001,6.18,6.18,0.6
+100025,HDFC Short Term Debt Fund - Regular - Growth,Low,Low,0.6666666666666667,7.37,1.84,0.56
+119120,SBI Magnum Gilt Fund - Regular Plan - Growth,Low,Low,0.3666666666666667,6.07,1.52,0.77
+118636,Nippon India Gilt Securities Fund - Regular - Growth,Low,Low,0.3666666666666667,5.31,1.33,0.55
+101208,ABSL Liquid Fund - Regular - Growth,Low,Low,0.3333333333333333,5.14,5.14,0.79
+148567,Mirae Asset Large Cap Fund - Regular - Growth,Moderate,Moderate,0.83,14.81,1.06,1.46
+120843,Kotak Flexicap Fund - Regular - Growth,Moderately High,Moderate,0.81,15.65,0.98,1.45
+100016,HDFC Top 100 Fund - Regular Plan - Growth,Moderate,Moderate,0.8,14.84,1.06,1.55
+120504,ICICI Pru Bluechip Fund - Direct - Growth,Moderate,Moderate,0.8,14.41,1.03,0.8
+120506,ICICI Pru Value Discovery Fund - Regular - Growth,Moderately High,Moderate,0.7500000000000001,14.76,0.98,1.41
+118632,Nippon India Large Cap Fund - Regular - Growth,Moderate,Moderate,0.6900000000000001,14.0,1.0,1.51
+102887,UTI Flexi Cap Fund - Regular - Growth,Moderately High,Moderate,0.635,15.34,0.96,1.64
+125497,HDFC Top 100 Fund - Direct Plan - Growth,Moderate,Moderate,0.61,13.38,0.96,0.92
+101206,ABSL Frontline Equity Fund - Regular - Growth,Moderate,Moderate,0.56,13.78,0.98,1.6
+148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,Moderately High,Moderate,0.55,14.56,0.91,1.52
+118633,Nippon India Large Cap Fund - Direct - Growth,Moderate,Moderate,0.4700000000000001,12.33,0.88,0.72
+149322,DSP Top 100 Equity Fund - Regular - Growth,Moderate,Moderate,0.465,12.82,0.92,1.54
+118635,Nippon India ETF Nifty 50 BeES,Moderate,Moderate,0.38,11.77,0.91,0.89
+119093,Axis Bluechip Fund - Direct - Growth,Moderate,Moderate,0.38,12.14,0.87,0.75
+119551,SBI Bluechip Fund - Regular Plan - Growth,Moderate,Moderate,0.37500000000000006,12.36,0.88,1.54
+102885,UTI Nifty 50 Index Fund - Regular - Growth,Moderate,Moderate,0.36000000000000004,12.1,0.93,1.57
+120841,Kotak Bluechip Fund - Regular - Growth,Moderate,Moderate,0.26,12.25,0.87,1.59
+119552,SBI Bluechip Fund - Direct Plan - Growth,Moderate,Moderate,0.23,11.3,0.81,0.66
+120503,ICICI Pru Bluechip Fund - Regular - Growth,Moderate,Moderate,0.2,11.54,0.82,1.42
+119092,Axis Bluechip Fund - Regular - Growth,Moderate,Moderate,0.14500000000000002,11.84,0.85,1.64
