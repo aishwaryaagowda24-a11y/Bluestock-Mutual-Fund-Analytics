@@ -1,0 +1,14 @@
+BLUESTOCK MUTUAL FUND ANALYTICS - DAY 4 FINDINGS
+
+1. NAV history contains 40 unique schemes across 1150 recorded dates.
+2. The largest fund house by latest recorded AUM is SBI Mutual Fund.
+3. Total AUM changed from 3,018,000 crore to 6,274,000 crore between the first and last recorded dates.
+4. The highest recorded SIP inflow was 31,002.00 in the dataset's recorded units.
+5. The category with the highest aggregate recorded inflow is Liquid.
+6. The most frequent transaction type is SIP with 19716 records in the cleaned transaction dataset.
+7. The state with the highest transaction amount in the source dataset is Punjab.
+8. The sector with the highest average holding weight per recorded holding is Consumer Goods.
+9. Average supplied scheme returns: 1-year 14.38%, 3-year 14.09%, and 5-year 14.52%.
+10. The analysis includes 10 cleaned source datasets.
+11. The analysis generated 17 visualizations.
+12. The transaction dataset contains 32778 original cleaned staging records.
